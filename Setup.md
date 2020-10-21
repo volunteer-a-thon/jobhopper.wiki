@@ -87,6 +87,6 @@ When you're finished with the project, you can exit the database with `\q` and s
 
 You should now be able to run migrations to populate your Django models, and run the server.
 
-* `python manage.py migrate`[[If you see **psycopg2.OperationalError: could not connect to server: Connection refused[…]**, restart the Postgres server and try again]]
+* `python manage.py migrate` [[If you see **psycopg2.OperationalError: could not connect to server: Connection refused[…]**, restart the Postgres server and try again]]
 * [Optional] `python manage.py runserver` The default server should run on http://127.0.0.1:8000. Check the health API endpoint to make sure things are working as expected: http://127.0.0.1:8000/api/v1/health. Check http://127.0.0.1:8000/jobs/ to see all available endpoints.
 * Make sure that `python manage.py test` works when committing code
