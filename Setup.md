@@ -61,7 +61,7 @@ Install the requirements in the base project directory. Make sure you branched f
 
 [For virtualenv users]
 * `cd <insert path here>jobhopper`
-* `python3.7 -m virtualenv --python=3.7 venv`
+* `virtualenv venv`
 * `. ./venv/bin/activate`
 * `pip install -r requirements.txt`
 
