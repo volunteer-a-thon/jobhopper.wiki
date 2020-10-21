@@ -9,6 +9,6 @@ The two tasks we have for this volunteer-a-thon are listed below:
 2. Adding point in time and rerunability to the load process: Add CICD actions for testing Django, add backend Django tests, streamline data updates and de-duplications
 
 Related tickets:
-https://github.com/codeforboston/jobhopper/issues/62
-https://github.com/codeforboston/jobhopper/issues/83
+* https://github.com/codeforboston/jobhopper/issues/62
+* https://github.com/codeforboston/jobhopper/issues/83
 
