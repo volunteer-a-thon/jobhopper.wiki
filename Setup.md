@@ -87,3 +87,4 @@ You should now be able to run migrations to populate your Django models, and run
 
 * `python manage.py migrate`
 * [Optional] `python manage.py runserver` The default server should run on http://127.0.0.1:8000. Check the health API endpoint to make sure things are working as expected: http://127.0.0.1:8000/api/v1/health. Check http://127.0.0.1:8000/jobs/ to see all available endpoints.
+* Make sure that `python manage.py test` works when committing code
