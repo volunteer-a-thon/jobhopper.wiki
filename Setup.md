@@ -8,7 +8,7 @@ Thanks for joining the volunteer-a-thon! Here's a primer on how to get started.
 
 ## Set up git
 
-Clone the repository to a convenient directory on your local machine, and set the local user for the repository. When you commit code, git should prompt you for the username and password (shared via lastpass).
+Clone the repository to a convenient directory on your local machine, go to that directory, and set the local user for the repository. When you commit code, git should prompt you for the username and password (shared via lastpass).
 
 * `git clone https://github.com/volunteer-a-thon/jobhopper.git`
 * `git config --local user.name "volunteer-a-thon"`
@@ -61,9 +61,10 @@ Install the requirements in the base project directory. Make sure you branched f
 
 [For virtualenv users]
 * `cd <insert path here>jobhopper`
-* `virtualenv venv`
+* `virtualenv venv` [[ If you don't have python3.7 virtualenv installed, but you do have 3.7, do `pip3.7 install virtualenv` now]]
 * `. ./venv/bin/activate`
-* `pip install -r requirements.txt`
+* `pip install -r requirements.txt` [[If you get an error like 'pg_config executable not found' here, skip down to installing postgres and return to this after]]
+
 
 Add the base project directory to your `.bash_profile` and source it:
 `export PYTHONPATH="<insert path here>/jobhopper"`
@@ -72,19 +73,20 @@ Add the base project directory to your `.bash_profile` and source it:
 
 Install PostgreSQL with homebrew.
 
-* `brew install postgresql`
-* [Run once] Initialize the data storage area `initdb /usr/local/var/postgres`
+* `brew install postgresql` [[This may take a while, depending on the last time you updated homebrew]]
+* [Run once] Initialize the data storage area `initdb /usr/local/var/postgres` [You may get an init error that says that the directory already exists. If it does, you can skip this step]]
 * Start a local Postgres server: `pg_ctl -D /usr/local/var/postgres start`
-* [Run once] Create a database for the project `creatdb jobhopperdatabase`
+* [Run once] Create a database for the project `createdb jobhopperdatabase`
 * `psql jobhopperdatabase`
 * [Run once] Create the test user `CREATE ROLE jobuser SUPERUSER LOGIN PASSWORD 'jobuser';`
 
-When you're finished with the project, you can stop the server with `pg_ctl -D /usr/local/var/postgres stop`
+When you're finished with the project, you can exit the database with `\q` and stop the server with `pg_ctl -D /usr/local/var/postgres stop` [[Don’t stop the server until you’re ready to end coding for the day! You’ll need it up and running for Django]]
+
 
 ## Run Django
 
 You should now be able to run migrations to populate your Django models, and run the server.
 
-* `python manage.py migrate`
+* `python manage.py migrate`[[If you see **psycopg2.OperationalError: could not connect to server: Connection refused[…]**, restart the Postgres server and try again]]
 * [Optional] `python manage.py runserver` The default server should run on http://127.0.0.1:8000. Check the health API endpoint to make sure things are working as expected: http://127.0.0.1:8000/api/v1/health. Check http://127.0.0.1:8000/jobs/ to see all available endpoints.
 * Make sure that `python manage.py test` works when committing code
