@@ -10,16 +10,16 @@ Thanks for joining the volunteer-a-thon! Here's a primer on how to get started.
 
 If you have your own GitHub account, you can fork the repository at https://github.com/codeforboston/jobhopper and proceed with your personal account. Else, feel free to use the `volunteer-a-thon` account.
 
-Clone the repository to a convenient directory on your local machine, go to that directory, and set the local user for the repository. When you commit code, git should prompt you for the username and password (shared via lastpass).
+Clone the repository to a convenient directory on your local machine, go to that directory, and set the local user for the repository. When you commit code, git should prompt you for the username and password.
 
 * `git clone https://github.com/volunteer-a-thon/jobhopper.git`
 * `git config --local user.name "volunteer-a-thon"`
 
-To get the latest updates from the upstream `jobhopper` project, add the upstream repository. Branches should build on the upstream `V1.1.0` branch.
+To get the latest updates from the upstream `jobhopper` project, add the upstream repository. Branches should build on the upstream `develop` branch.
 
 * `git remote add upstream https://github.com/codeforboston/jobhopper.git`
 * `git fetch upstream`
-* `git checkout -b <branch-name> upstream/V1.1.0`
+* `git checkout -b <branch-name> upstream/develop`
 
 Add a local gitignore file to your git config for the repository
 
@@ -53,7 +53,7 @@ DB_HOST='127.0.0.1'
 
 ## Configure your environment
 
-Install the requirements in the base project directory. Make sure you branched from the `V1.1.0` branch.
+Install the requirements in the base project directory. Make sure you branched from the `develop` branch.
 
 [For users of Anaconda]
 * `cd <insert path here>jobhopper`
