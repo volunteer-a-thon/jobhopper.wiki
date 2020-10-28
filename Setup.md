@@ -75,7 +75,7 @@ Add the base project directory to your `.bash_profile` and source it:
 
 Install PostgreSQL with homebrew.
 
-* `brew install postgresql` [[This may take a while, depending on the last time you updated homebrew]]
+* `brew install postgresql` [This may take a while, depending on the last time you updated homebrew]
 * [Run once] Initialize the data storage area `initdb /usr/local/var/postgres` [You may get an init error that says that the directory already exists. If it does, you can skip this step]]
 * Start a local Postgres server: `pg_ctl -D /usr/local/var/postgres start`
 * [Run once] Create a database for the project `createdb jobhopperdatabase`
