@@ -65,7 +65,7 @@ Install the requirements in the base project directory. Make sure you branched f
 * `cd <insert path here>jobhopper`
 * `virtualenv venv` [[ If you don't have python3.7 virtualenv installed, but you do have 3.7, do `pip3.7 install virtualenv` now]]
 * `. ./venv/bin/activate`
-* `pip install -r requirements.txt` [[If you get an error like 'pg_config executable not found' here, skip down to installing postgres and return to this after]]
+* `pip install -r requirements.txt` [[If you get an error like 'pg_config executable not found' here, skip down to installing postgres and return to this after. If you get a psycopg2 error, try installing psycopg2-binary and make sure all other requirements are covered.]]
 
 
 Add the base project directory to your `.bash_profile` and source it:
