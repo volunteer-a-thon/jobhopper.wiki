@@ -8,9 +8,9 @@ Thanks for joining the volunteer-a-thon! Here's a primer on how to get started.
 
 ## Set up git
 
-If you have your own GitHub account, you can fork the repository at https://github.com/codeforboston/jobhopper and proceed with your personal account. Else, feel free to use the `volunteer-a-thon` account.
+If you have your own GitHub account, proceed with your personal account. First, fork the repository at https://github.com/codeforboston/jobhopper
 
-Clone the repository to a convenient directory on your local machine, go to that directory, and set the local user for the repository. When you commit code, git should prompt you for the username and password.
+Clone the forked repository to a convenient directory on your local machine, go to that directory, and set the local user for the repository. When you commit code, git should prompt you for the username and password.
 
 * `git clone https://github.com/volunteer-a-thon/jobhopper.git`
 * `git config --local user.name "volunteer-a-thon"`
